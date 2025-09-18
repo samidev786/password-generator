@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5); /* gradient background */
+}
+
+.center-box {
+    border-radius: 1.5rem;
+    width: 65%;
+    max-width: 500px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-box {
+    width: 100%;
+    background: #f8f9ff;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.sub-box h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.sub-box h5 {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    font-weight: normal;
+}
+
+.password-shower,
+#password-shower {
+    width: 90%;
+    min-height: 3rem;
+    border-radius: 0.7rem;
+    padding: 0.6rem 1rem;
+    background-color: #1a1a1a;
+    color: #fff !important;
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    border: none;
+    outline: none;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.password-shower:focus {
+    background-color: #222;
+    box-shadow: 0 0 8px #6a82fb;
+}
+
+button {
+    border: none;
+    border-radius: 0.7rem !important;
+    margin-top: 1rem !important;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+ @media(max-width:639px){
+    .center-box{
+        width: 90%;
+    }
+ }
+  @media(max-width:442px){
+    .center-box{
+        width: 90%;
+    }
+ }
+ @media(max-width:375px){
+    .password-shower,
+#password-shower {
+    width: 100%;
+}
+ }
